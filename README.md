@@ -20,7 +20,9 @@ nothing is hooked.
 
     ./gradlew assembleRelease
 
-Needs JDK 17 or 21. The APK is signed with the local debug key.
+Needs JDK 17 or 21. The APK is signed with the local debug key. To use another key, pass
+`-PkeystoreProperties=/path/to/keystore.properties` with `storeFile`, `storePassword`, `keyAlias` and
+`keyPassword`.
 
 ## Logs
 
